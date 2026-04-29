@@ -57,6 +57,8 @@ Authorization: Bearer $ARK_API_KEY
 
 ### 快速开始（推荐工作流）
 
+在部署好的comfyui中导入仓库中的Seedance-2-0-多模态工作流-2026_4_30.json即可快速开始！
+
 #### 1）文生视频
 
 使用节点：`Seedance 2.0 文生视频`
