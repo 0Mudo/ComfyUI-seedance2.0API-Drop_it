@@ -1,0 +1,4 @@
+aiohttp
+torch
+Pillow
+numpy
