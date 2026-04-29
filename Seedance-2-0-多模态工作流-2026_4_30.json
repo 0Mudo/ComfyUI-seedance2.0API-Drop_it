@@ -1,0 +1,483 @@
+{
+  "id": "00000000-0000-0000-0000-000000000000",
+  "revision": 0,
+  "last_node_id": 13,
+  "last_link_id": 10,
+  "nodes": [
+    {
+      "id": 9,
+      "type": "Seedance2_0_AssetIDsMerge",
+      "pos": [
+        428.4437739622511,
+        101.76333364362607
+      ],
+      "size": [
+        218.9947265625,
+        86
+      ],
+      "flags": {},
+      "order": 4,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "资产ID1",
+          "shape": 7,
+          "type": "STRING",
+          "link": 7
+        },
+        {
+          "name": "资产ID2",
+          "shape": 7,
+          "type": "STRING",
+          "link": null
+        },
+        {
+          "name": "资产ID3",
+          "shape": 7,
+          "type": "STRING",
+          "link": null
+        },
+        {
+          "name": "资产ID4",
+          "shape": 7,
+          "type": "STRING",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "资产列表",
+          "type": "LIST",
+          "links": null
+        },
+        {
+          "name": "合并字符串",
+          "type": "STRING",
+          "links": [
+            8
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "Seedance2_0_AssetIDsMerge",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {},
+          "version": "7.5.2"
+        }
+      },
+      "widgets_values": []
+    },
+    {
+      "id": 7,
+      "type": "Seedance_ImageLoader",
+      "pos": [
+        59.38460206299598,
+        300.8064825331116
+      ],
+      "size": [
+        270,
+        358.00000000000006
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "图像",
+          "type": "IMAGE",
+          "links": [
+            9
+          ]
+        },
+        {
+          "name": "遮罩",
+          "type": "MASK",
+          "links": null
+        },
+        {
+          "name": "路径",
+          "type": "STRING",
+          "links": null
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "Seedance_ImageLoader",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {},
+          "version": "7.5.2"
+        }
+      },
+      "widgets_values": [
+        "1.png",
+        "",
+        "image"
+      ]
+    },
+    {
+      "id": 8,
+      "type": "Seedance_VideoLoader",
+      "pos": [
+        58.25367508066885,
+        118.06753097216932
+      ],
+      "size": [
+        270,
+        106
+      ],
+      "flags": {},
+      "order": 1,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "视频路径",
+          "type": "STRING",
+          "links": [
+            7
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "Seedance_VideoLoader",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {},
+          "version": "7.5.2"
+        }
+      },
+      "widgets_values": [
+        "1.png",
+        "",
+        "image"
+      ]
+    },
+    {
+      "id": 10,
+      "type": "LoadAndCombinedAudio_",
+      "pos": [
+        50.572795992367375,
+        721.0203982057837
+      ],
+      "size": [
+        275.70175686923017,
+        252
+      ],
+      "flags": {},
+      "order": 2,
+      "mode": 0,
+      "inputs": [
+        {
+          "label": "音频",
+          "name": "audios",
+          "type": "AUDIOBASE64",
+          "widget": {
+            "name": "audios"
+          },
+          "link": null
+        },
+        {
+          "label": "开始时间",
+          "name": "start_time",
+          "type": "FLOAT",
+          "widget": {
+            "name": "start_time"
+          },
+          "link": null
+        },
+        {
+          "label": "持续时间",
+          "name": "duration",
+          "type": "FLOAT",
+          "widget": {
+            "name": "duration"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "音频文件路径",
+          "type": "STRING",
+          "links": [
+            10
+          ]
+        },
+        {
+          "name": "音频",
+          "type": "AUDIO",
+          "links": null
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfyui-mixlab-nodes",
+        "ver": "32b22c39cbe13b46df29ef1b6ab088c2eb4389d2",
+        "Node name for S&R": "LoadAndCombinedAudio_",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {},
+          "version": "7.5.2"
+        }
+      },
+      "widgets_values": [
+        {
+          "base64": []
+        },
+        0,
+        0
+      ]
+    },
+    {
+      "id": 13,
+      "type": "MarkdownNote",
+      "pos": [
+        -578.0442569259882,
+        112.5503299039598
+      ],
+      "size": [
+        552.4443582587601,
+        850.2842357366293
+      ],
+      "flags": {},
+      "order": 3,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [],
+      "title": "Markdown注释",
+      "properties": {},
+      "widgets_values": [
+        "# Seedance 2.0 多模态工作流（ComfyUI API）\n\n**作者**：M1ssYukkio（0Mudo）  \n**用途**：交流学习 / 工作流参考  \n**文件**：seedance_multimodal_api.json\n\n---\n\n## 简介\n\n本工作流用于在 ComfyUI 中完成一条“图像参考 + 视频参考 + 文本提示 → Seedance 2.0 多模态生成”的完整链路，并通过 TOS 将本地参考视频上传为可访问 URL 后再提交到 Seedance 2.0。\n\nps:本地上传tos自动转url链接参考视频节点测试中，欢迎自己折腾测试一下，本工作流中不使用该节点。\n---\n\n## 开源与声明\n\n- 本工作流按仓库中已有的开源协议发布，许可条款以仓库根目录的 `LICENSE` 文件为准。\n- 请保留作者署名与来源信息，尊重开源贡献。\n- 请勿盗版、搬运后二次售卖或以此牟利；仅供交流学习使用。\n\n---\n\n## 运行前准备\n\n- 已正确安装并启用 `Drop_it` 节点（确保能在 ComfyUI 中看到 `Seedance 2.0` 分类下的节点）。\n- 已准备以下密钥（在工作流节点中填写）：\n  - `Seedance2_0_MultimodalVideo`：`API密钥`\n  - `Seedance2_0_TOSUploadVideoURL`：`AccessKey / SecretKey / Bucket`（以及与你账号匹配的 Region/Endpoint）\n- 输入文件放在 ComfyUI 的 `input` 目录中（或在节点里改为你自己的文件）：\n  - `example.png`\n  - `4926.mp4`\n\n---\n\n## 常见问题\n\n- **为什么必须上传参考视频到 TOS？**  \n  Seedance 2.0 的参考视频通常需要公网可访问的 URL（`http/https`）或素材库形式的引用，不能直接用本地路径提交，因此需要先上传再引用。\n  如果音频无法本地上传，请也采用URL形式，以直链的形式上传。\n  另外，抖音对于音频版权严格，生成时请注意，任务有概率因此错误。\n\n\n---\n\n## 致谢\n\n- ComfyUI\n- Drop_it / Seedance 2.0 节点实现与相关依赖\n- 惠绘工坊\n"
+      ],
+      "color": "#432",
+      "bgcolor": "#653"
+    },
+    {
+      "id": 6,
+      "type": "Seedance2_0_AdvancedVideo",
+      "pos": [
+        734.3051910644929,
+        97.91433675197595
+      ],
+      "size": [
+        400,
+        938
+      ],
+      "flags": {},
+      "order": 5,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "参考视频1",
+          "shape": 7,
+          "type": "STRING",
+          "link": 8
+        },
+        {
+          "name": "参考视频2",
+          "shape": 7,
+          "type": "STRING",
+          "link": null
+        },
+        {
+          "name": "参考视频3",
+          "shape": 7,
+          "type": "STRING",
+          "link": null
+        },
+        {
+          "name": "参考视频4",
+          "shape": 7,
+          "type": "STRING",
+          "link": null
+        },
+        {
+          "name": "图像参考1",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": 9
+        },
+        {
+          "name": "图像参考2",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": null
+        },
+        {
+          "name": "图像参考3",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": null
+        },
+        {
+          "name": "图像参考4",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": null
+        },
+        {
+          "name": "图像参考5",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": null
+        },
+        {
+          "name": "图像参考6",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": null
+        },
+        {
+          "name": "图像参考7",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": null
+        },
+        {
+          "name": "图像参考8",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": null
+        },
+        {
+          "name": "图像参考9",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": null
+        },
+        {
+          "name": "参考音频1",
+          "shape": 7,
+          "type": "STRING",
+          "link": 10
+        },
+        {
+          "name": "参考音频2",
+          "shape": 7,
+          "type": "STRING",
+          "link": null
+        },
+        {
+          "name": "参考音频3",
+          "shape": 7,
+          "type": "STRING",
+          "link": null
+        },
+        {
+          "name": "参考音频4",
+          "shape": 7,
+          "type": "STRING",
+          "link": null
+        },
+        {
+          "name": "资产列表",
+          "shape": 7,
+          "type": "LIST",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "视频",
+          "type": "STRING",
+          "links": null
+        },
+        {
+          "name": "视频URI",
+          "type": "STRING",
+          "links": null
+        },
+        {
+          "name": "响应信息",
+          "type": "DICT",
+          "links": null
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "Seedance2_0_AdvancedVideo",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {},
+          "version": "7.5.2"
+        }
+      },
+      "widgets_values": [
+        "",
+        "参考@视频1的人物动作，生成@图像1的画面",
+        "doubao-seedance-2.0-260128",
+        "720p",
+        "adaptive",
+        "5",
+        false,
+        "reference_image",
+        "{}",
+        "https://ark.cn-beijing.volces.com/api/v3",
+        -1,
+        1200,
+        5,
+        true,
+        false,
+        false,
+        "default",
+        172800,
+        false,
+        "",
+        ""
+      ]
+    }
+  ],
+  "links": [
+    [
+      7,
+      8,
+      0,
+      9,
+      0,
+      "STRING"
+    ],
+    [
+      8,
+      9,
+      1,
+      6,
+      0,
+      "STRING"
+    ],
+    [
+      9,
+      7,
+      0,
+      6,
+      4,
+      "IMAGE"
+    ],
+    [
+      10,
+      10,
+      0,
+      6,
+      13,
+      "STRING"
+    ]
+  ],
+  "groups": [],
+  "config": {},
+  "extra": {
+    "ue_links": [],
+    "ds": {
+      "scale": 0.9646149645000026,
+      "offset": [
+        1407.4114344017999,
+        151.47058766085453
+      ]
+    },
+    "workflowRendererVersion": "LG",
+    "frontendVersion": "1.34.9",
+    "VHS_latentpreview": false,
+    "VHS_latentpreviewrate": 0,
+    "VHS_MetadataImage": true,
+    "VHS_KeepIntermediate": true
+  },
+  "version": 0.4
+}
